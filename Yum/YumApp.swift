@@ -6,12 +6,19 @@
 //
 
 import SwiftUI
+import FirebaseCore
 
 @main
 struct YumApp: App {
+    
+    // Initialize Firebase when app launches
+    init() {
+        FirebaseApp.configure()
+    }
+    
     var body: some Scene {
         WindowGroup {
-            ContentView()
+            LoginView()  // Changed from ContentView() to LoginView()
         }
     }
 }

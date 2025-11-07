@@ -6,6 +6,12 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		01B6BF35B0A0DF14C55FE857 /* Pods_YumTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ED55AFD6CB6ACE68EDA2F132 /* Pods_YumTests.framework */; };
+		4442DC7850A8008CEBB3F96E /* Pods_Yum.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3944416EDFBFA3A243D6C396 /* Pods_Yum.framework */; };
+		E30C0AEF5E2B65AA0171D5B9 /* Pods_Yum_YumUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7FBDCBA521EB6112547D7F96 /* Pods_Yum_YumUITests.framework */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		5E060F742EB3491700240E04 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -24,14 +30,36 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		3944416EDFBFA3A243D6C396 /* Pods_Yum.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Yum.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E060F662EB3491600240E04 /* Yum.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yum.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E060F732EB3491700240E04 /* YumTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YumTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E060F7D2EB3491700240E04 /* YumUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YumUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		7FBDCBA521EB6112547D7F96 /* Pods_Yum_YumUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Yum_YumUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		979DE0914F7238D6784C63C9 /* Pods-Yum-YumUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum-YumUITests.release.xcconfig"; path = "Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests.release.xcconfig"; sourceTree = "<group>"; };
+		A45A9AC4A4B4B8D3542C3715 /* Pods-Yum-YumUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum-YumUITests.debug.xcconfig"; path = "Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests.debug.xcconfig"; sourceTree = "<group>"; };
+		C060A48CA93B0ABEFAB74E67 /* Pods-YumTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-YumTests.release.xcconfig"; path = "Target Support Files/Pods-YumTests/Pods-YumTests.release.xcconfig"; sourceTree = "<group>"; };
+		C660877AC6C17948CF43AA40 /* Pods-Yum.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum.release.xcconfig"; path = "Target Support Files/Pods-Yum/Pods-Yum.release.xcconfig"; sourceTree = "<group>"; };
+		DD24EE20B440A128E81A7225 /* Pods-YumTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-YumTests.debug.xcconfig"; path = "Target Support Files/Pods-YumTests/Pods-YumTests.debug.xcconfig"; sourceTree = "<group>"; };
+		ED55AFD6CB6ACE68EDA2F132 /* Pods_YumTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_YumTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		EF0B855D77818D30E4C3BDAF /* Pods-Yum.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum.debug.xcconfig"; path = "Target Support Files/Pods-Yum/Pods-Yum.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		5ED2209F2EBE4DF4002BD944 /* Exceptions for "Yum" folder in "Yum" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 5E060F652EB3491600240E04 /* Yum */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		5E060F682EB3491600240E04 /* Yum */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				5ED2209F2EBE4DF4002BD944 /* Exceptions for "Yum" folder in "Yum" target */,
+			);
 			path = Yum;
 			sourceTree = "<group>";
 		};
@@ -52,6 +80,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				4442DC7850A8008CEBB3F96E /* Pods_Yum.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -59,6 +88,7 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				01B6BF35B0A0DF14C55FE857 /* Pods_YumTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -66,12 +96,36 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				E30C0AEF5E2B65AA0171D5B9 /* Pods_Yum_YumUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1B2C3E6E278DA05B70683260 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				3944416EDFBFA3A243D6C396 /* Pods_Yum.framework */,
+				7FBDCBA521EB6112547D7F96 /* Pods_Yum_YumUITests.framework */,
+				ED55AFD6CB6ACE68EDA2F132 /* Pods_YumTests.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		2D600ED1B31FB017FBFB9ED3 /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				EF0B855D77818D30E4C3BDAF /* Pods-Yum.debug.xcconfig */,
+				C660877AC6C17948CF43AA40 /* Pods-Yum.release.xcconfig */,
+				A45A9AC4A4B4B8D3542C3715 /* Pods-Yum-YumUITests.debug.xcconfig */,
+				979DE0914F7238D6784C63C9 /* Pods-Yum-YumUITests.release.xcconfig */,
+				DD24EE20B440A128E81A7225 /* Pods-YumTests.debug.xcconfig */,
+				C060A48CA93B0ABEFAB74E67 /* Pods-YumTests.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
 		5E060F5D2EB3491600240E04 = {
 			isa = PBXGroup;
 			children = (
@@ -79,6 +133,8 @@
 				5E060F762EB3491700240E04 /* YumTests */,
 				5E060F802EB3491700240E04 /* YumUITests */,
 				5E060F672EB3491600240E04 /* Products */,
+				2D600ED1B31FB017FBFB9ED3 /* Pods */,
+				1B2C3E6E278DA05B70683260 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -99,9 +155,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 5E060F872EB3491700240E04 /* Build configuration list for PBXNativeTarget "Yum" */;
 			buildPhases = (
+				F84BEC2AE95E07D1BD8A23BF /* [CP] Check Pods Manifest.lock */,
 				5E060F622EB3491600240E04 /* Sources */,
 				5E060F632EB3491600240E04 /* Frameworks */,
 				5E060F642EB3491600240E04 /* Resources */,
+				4E7BF5F0AF0C9568C649494C /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -111,8 +169,6 @@
 				5E060F682EB3491600240E04 /* Yum */,
 			);
 			name = Yum;
-			packageProductDependencies = (
-			);
 			productName = Yum;
 			productReference = 5E060F662EB3491600240E04 /* Yum.app */;
 			productType = "com.apple.product-type.application";
@@ -121,6 +177,7 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 5E060F8A2EB3491700240E04 /* Build configuration list for PBXNativeTarget "YumTests" */;
 			buildPhases = (
+				6C0F824C1AF1CADB704112AB /* [CP] Check Pods Manifest.lock */,
 				5E060F6F2EB3491700240E04 /* Sources */,
 				5E060F702EB3491700240E04 /* Frameworks */,
 				5E060F712EB3491700240E04 /* Resources */,
@@ -134,8 +191,6 @@
 				5E060F762EB3491700240E04 /* YumTests */,
 			);
 			name = YumTests;
-			packageProductDependencies = (
-			);
 			productName = YumTests;
 			productReference = 5E060F732EB3491700240E04 /* YumTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
@@ -144,9 +199,11 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 5E060F8D2EB3491700240E04 /* Build configuration list for PBXNativeTarget "YumUITests" */;
 			buildPhases = (
+				C3C9052A580972199B4CAEFA /* [CP] Check Pods Manifest.lock */,
 				5E060F792EB3491700240E04 /* Sources */,
 				5E060F7A2EB3491700240E04 /* Frameworks */,
 				5E060F7B2EB3491700240E04 /* Resources */,
+				D02A373AE0C93B1109A02193 /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -157,8 +214,6 @@
 				5E060F802EB3491700240E04 /* YumUITests */,
 			);
 			name = YumUITests;
-			packageProductDependencies = (
-			);
 			productName = YumUITests;
 			productReference = 5E060F7D2EB3491700240E04 /* YumUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
@@ -230,6 +285,117 @@
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		4E7BF5F0AF0C9568C649494C /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Yum/Pods-Yum-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Yum/Pods-Yum-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Yum/Pods-Yum-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		6C0F824C1AF1CADB704112AB /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-YumTests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C3C9052A580972199B4CAEFA /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Yum-YumUITests-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		D02A373AE0C93B1109A02193 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			inputPaths = (
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		F84BEC2AE95E07D1BD8A23BF /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-Yum-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
 		5E060F622EB3491600240E04 /* Sources */ = {
@@ -392,6 +558,7 @@
 		};
 		5E060F882EB3491700240E04 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = EF0B855D77818D30E4C3BDAF /* Pods-Yum.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -399,7 +566,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 35LVKASFFG;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Yum/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -424,6 +593,7 @@
 		};
 		5E060F892EB3491700240E04 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C660877AC6C17948CF43AA40 /* Pods-Yum.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -431,7 +601,9 @@
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 35LVKASFFG;
 				ENABLE_PREVIEWS = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = Yum/Info.plist;
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -456,6 +628,7 @@
 		};
 		5E060F8B2EB3491700240E04 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = DD24EE20B440A128E81A7225 /* Pods-YumTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -478,6 +651,7 @@
 		};
 		5E060F8C2EB3491700240E04 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = C060A48CA93B0ABEFAB74E67 /* Pods-YumTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -500,6 +674,7 @@
 		};
 		5E060F8E2EB3491700240E04 /* Debug */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = A45A9AC4A4B4B8D3542C3715 /* Pods-Yum-YumUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -520,6 +695,7 @@
 		};
 		5E060F8F2EB3491700240E04 /* Release */ = {
 			isa = XCBuildConfiguration;
+			baseConfigurationReference = 979DE0914F7238D6784C63C9 /* Pods-Yum-YumUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
