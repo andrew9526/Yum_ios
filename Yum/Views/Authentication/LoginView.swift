@@ -100,10 +100,10 @@ struct LoginView: View {
                     .progressViewStyle(CircularProgressViewStyle(tint: .white))
             }
         }
-        .sheet(item: $authService.currentUser) { user in
+        .fullScreenCover(item: $authService.currentUser) { user in
             if user.isProfileComplete {
-                // Navigate to main app
-                HomeScreenPlaceholder(authService: authService)
+                // Navigate to Radar screen
+                RadarView(authService: authService)
             } else {
                 // Navigate to profile setup
                 ProfileSetupView(authService: authService)
@@ -125,57 +125,6 @@ struct LoginView: View {
                     isLoading = false
                 }
             }
-        }
-    }
-}
-
-// Temporary placeholder for home screen
-struct HomeScreenPlaceholder: View {
-    @ObservedObject var authService: AuthenticationService
-    @Environment(\.dismiss) var dismiss
-    
-    var body: some View {
-        NavigationView {
-            VStack(spacing: 20) {
-                Text("🎉 Welcome to Yum!")
-                    .font(.largeTitle)
-                    .fontWeight(.bold)
-                
-                if let user = authService.currentUser {
-                    VStack(spacing: 8) {
-                        Text("Hello, \(user.nickname)!")
-                            .font(.title2)
-                        Text(user.email)
-                            .font(.caption)
-                            .foregroundColor(.secondary)
-                    }
-                    .padding()
-                    .background(Color.gray.opacity(0.1))
-                    .cornerRadius(12)
-                }
-                
-                Text("Radar Screen Coming Soon!")
-                    .font(.title3)
-                    .foregroundColor(.secondary)
-                
-                Spacer()
-                
-                Button(action: {
-                    try? authService.signOut()
-                }) {
-                    Text("Sign Out")
-                        .font(.headline)
-                        .foregroundColor(.white)
-                        .frame(maxWidth: .infinity)
-                        .frame(height: 50)
-                        .background(Color.red)
-                        .cornerRadius(10)
-                }
-                .padding(.horizontal, 32)
-                .padding(.bottom, 32)
-            }
-            .padding()
-            .navigationTitle("Home")
         }
     }
 }
