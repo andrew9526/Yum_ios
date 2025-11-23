@@ -8,7 +8,7 @@
 import Foundation
 import FirebaseFirestore
 
-struct User: Identifiable, Codable {
+struct User: Identifiable, Codable, Equatable, Hashable {
     var id: String?
     var email: String
     var firstName: String
@@ -51,5 +51,15 @@ struct User: Identifiable, Codable {
                !nickname.isEmpty &&
                age >= 18 &&
                !sex.isEmpty
+    }
+    
+    // Equatable conformance
+    static func == (lhs: User, rhs: User) -> Bool {
+        return lhs.id == rhs.id
+    }
+    
+    // Hashable conformance
+    func hash(into hasher: inout Hasher) {
+        hasher.combine(id)
     }
 }

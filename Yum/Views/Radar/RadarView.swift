@@ -2,16 +2,21 @@
 //  RadarView.swift
 //  Yum
 //
-//  Main radar screen showing nearby users
+//  Main radar screen showing nearby users with chat integration
 //
 
 import SwiftUI
 
 struct RadarView: View {
     @StateObject private var viewModel: RadarViewModel
+    @StateObject private var matchService = MatchService()
     @ObservedObject var authService: AuthenticationService
     @State private var rotationAngle: Double = 0
     @State private var selectedUser: NearbyUser?
+    @State private var showMatchNotification = false
+    @State private var matchedUser: User?
+    @State private var showingMatches = false
+    @State private var selectedMatchForChat: Match?
     
     init(authService: AuthenticationService) {
         self.authService = authService
@@ -75,6 +80,20 @@ struct RadarView: View {
             .navigationTitle("Nearby")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
+                ToolbarItem(placement: .navigationBarLeading) {
+                    Button(action: {
+                        showingMatches = true
+                    }) {
+                        HStack {
+                            Image(systemName: "heart.fill")
+                            Text("\(matchService.matches.count)")
+                                .font(.caption)
+                                .fontWeight(.bold)
+                        }
+                        .foregroundColor(.pink)
+                    }
+                }
+                
                 ToolbarItem(placement: .navigationBarTrailing) {
                     Button(action: {
                         try? authService.signOut()
@@ -85,17 +104,102 @@ struct RadarView: View {
             }
             .onAppear {
                 viewModel.startRadar()
+                // Start listening for matches
+                if let userId = authService.currentUser?.id {
+                    matchService.listenToMatches(userId: userId)
+                }
             }
             .onDisappear {
                 viewModel.stopRadar()
+                matchService.stopListening()
+            }
+            .onChange(of: matchService.newMatch) { _, newMatch in
+                if let match = newMatch,
+                   let currentUserId = authService.currentUser?.id {
+                    matchedUser = match.getOtherUser(currentUserId: currentUserId)
+                    showMatchNotification = true
+                    // Clear the newMatch after showing
+                    DispatchQueue.main.asyncAfter(deadline: .now() + 0.5) {
+                        matchService.newMatch = nil
+                    }
+                }
             }
             .sheet(item: $selectedUser) { user in
-                UserDetailView(user: user.user, onLike: {
-                    // TODO: Handle like
+                UserDetailView(
+                    user: user.user,
+                    matchService: matchService,
+                    currentUserId: authService.currentUser?.id ?? "",
+                    onLike: {
+                        handleLike(user: user.user)
+                    },
+                    onCancel: {
+                        selectedUser = nil
+                    }
+                )
+            }
+            .fullScreenCover(isPresented: $showMatchNotification) {
+                if let matchedUser = matchedUser,
+                   let match = matchService.matches.first(where: { m in
+                       m.getOtherUserId(currentUserId: authService.currentUser?.id ?? "") == matchedUser.id
+                   }) {
+                    MatchNotificationView(
+                        matchedUser: matchedUser,
+                        onChatNow: {
+                            showMatchNotification = false
+                            self.matchedUser = nil
+                            // Small delay to let notification dismiss
+                            DispatchQueue.main.asyncAfter(deadline: .now() + 0.3) {
+                                selectedMatchForChat = match
+                            }
+                        },
+                        onKeepSwiping: {
+                            showMatchNotification = false
+                            self.matchedUser = nil
+                        }
+                    )
+                }
+            }
+            .sheet(isPresented: $showingMatches) {
+                MatchesListView(
+                    matches: matchService.matches,
+                    currentUserId: authService.currentUser?.id ?? "",
+                    onSelectMatch: { match in
+                        selectedMatchForChat = match
+                    }
+                )
+            }
+            .sheet(item: $selectedMatchForChat) { match in
+                NavigationView {
+                    ChatView(match: match, currentUserId: authService.currentUser?.id ?? "")
+                }
+            }
+        }
+    }
+    
+    // MARK: - Handle Like
+    
+    private func handleLike(user: User) {
+        guard let currentUserId = authService.currentUser?.id,
+              let toUserId = user.id else {
+            return
+        }
+        
+        Task {
+            do {
+                let isMatch = try await matchService.likeUser(fromUserId: currentUserId, toUserId: toUserId)
+                
+                await MainActor.run {
                     selectedUser = nil
-                }, onCancel: {
-                    selectedUser = nil
-                })
+                    
+                    if isMatch {
+                        // Match notification will show via onChange
+                        print("🎉 It's a match!")
+                    } else {
+                        print("👍 Like sent")
+                    }
+                }
+            } catch {
+                print("❌ Error liking user: \(error.localizedDescription)")
             }
         }
     }
@@ -152,7 +256,7 @@ struct RadarView: View {
             }
             .stroke(
                 LinearGradient(
-                    gradient: Gradient(colors: [.pink.opacity(0.8), .clear]),
+                    gradient: Gradient(colors: [Color.blue.opacity(0.5), Color.clear]),
                     startPoint: .leading,
                     endPoint: .trailing
                 ),
@@ -231,8 +335,8 @@ struct RadarView: View {
     private var statsView: some View {
         HStack(spacing: 20) {
             statItem(icon: "antenna.radiowaves.left.and.right", value: "\(viewModel.nearbyCount)", label: "Nearby")
-            statItem(icon: "heart.fill", value: "0", label: "Matches")
-            statItem(icon: "message.fill", value: "0", label: "Chats")
+            statItem(icon: "heart.fill", value: "\(matchService.matches.count)", label: "Matches")
+            statItem(icon: "message.fill", value: "Chat", label: "Active")
         }
         .padding()
         .background(Color.white.opacity(0.8))
@@ -287,10 +391,12 @@ struct RadarView: View {
     }
 }
 
-// MARK: - User Detail View (Temporary)
+// MARK: - User Detail View
 
 struct UserDetailView: View {
     let user: User
+    let matchService: MatchService
+    let currentUserId: String
     let onLike: () -> Void
     let onCancel: () -> Void
     
@@ -375,6 +481,100 @@ struct UserDetailView: View {
             .padding()
             .navigationTitle("Profile")
             .navigationBarTitleDisplayMode(.inline)
+        }
+    }
+}
+
+// MARK: - Matches List View
+
+struct MatchesListView: View {
+    let matches: [Match]
+    let currentUserId: String
+    let onSelectMatch: (Match) -> Void
+    @Environment(\.dismiss) var dismiss
+    
+    var body: some View {
+        NavigationView {
+            List {
+                if matches.isEmpty {
+                    ContentUnavailableView(
+                        "No Matches Yet",
+                        systemImage: "heart.slash",
+                        description: Text("Start swiping to find matches!")
+                    )
+                } else {
+                    ForEach(matches) { match in
+                        if let otherUser = match.getOtherUser(currentUserId: currentUserId) {
+                            Button(action: {
+                                dismiss()
+                                onSelectMatch(match)
+                            }) {
+                                HStack(spacing: 15) {
+                                    // Profile Image
+                                    ZStack {
+                                        Circle()
+                                            .fill(Color.gray.opacity(0.3))
+                                            .frame(width: 60, height: 60)
+                                        
+                                        if let imageURL = otherUser.profileImageURL,
+                                           let url = URL(string: imageURL) {
+                                            AsyncImage(url: url) { phase in
+                                                switch phase {
+                                                case .success(let image):
+                                                    image
+                                                        .resizable()
+                                                        .scaledToFill()
+                                                        .frame(width: 60, height: 60)
+                                                        .clipShape(Circle())
+                                                default:
+                                                    Text(String(otherUser.nickname.prefix(1)))
+                                                        .font(.title2)
+                                                        .fontWeight(.bold)
+                                                        .foregroundColor(.white)
+                                                }
+                                            }
+                                        } else {
+                                            Text(String(otherUser.nickname.prefix(1)))
+                                                .font(.title2)
+                                                .fontWeight(.bold)
+                                                .foregroundColor(.white)
+                                        }
+                                    }
+                                    
+                                    VStack(alignment: .leading, spacing: 4) {
+                                        Text(otherUser.nickname)
+                                            .font(.headline)
+                                            .foregroundColor(.primary)
+                                        Text("\(otherUser.age) • \(otherUser.sex)")
+                                            .font(.subheadline)
+                                            .foregroundColor(.secondary)
+                                        Text("Matched \(match.matchedAt.formatted(date: .abbreviated, time: .omitted))")
+                                            .font(.caption)
+                                            .foregroundColor(.secondary)
+                                    }
+                                    
+                                    Spacer()
+                                    
+                                    Image(systemName: "message.fill")
+                                        .foregroundColor(.pink)
+                                        .font(.title2)
+                                }
+                                .padding(.vertical, 8)
+                            }
+                            .buttonStyle(PlainButtonStyle())
+                        }
+                    }
+                }
+            }
+            .navigationTitle("Matches")
+            .navigationBarTitleDisplayMode(.inline)
+            .toolbar {
+                ToolbarItem(placement: .navigationBarTrailing) {
+                    Button("Done") {
+                        dismiss()
+                    }
+                }
+            }
         }
     }
 }
