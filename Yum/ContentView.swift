@@ -1,6 +1,6 @@
 //
 //  ContentView.swift
-//  Yum
+//  Linken
 //
 //  Created by Ryan Andrew Biugos on 10/30/25.
 //

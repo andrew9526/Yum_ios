@@ -1,6 +1,6 @@
 //
 //  RadarViewModel.swift
-//  Yum
+//  Linken
 //
 //  ViewModel for Radar screen - manages BLE and user discovery
 //

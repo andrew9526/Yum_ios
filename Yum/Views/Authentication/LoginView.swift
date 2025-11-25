@@ -1,6 +1,6 @@
 //
 //  LoginView.swift
-//  Yum
+//  Linken
 //
 //  Login screen with Google Sign-In only
 //
@@ -27,16 +27,16 @@ struct LoginView: View {
                 
                 // App Logo and Title
                 VStack(spacing: 10) {
-                    Image(systemName: "heart.circle.fill")
+                    Image(systemName: "link.circle.fill")
                         .resizable()
                         .frame(width: 100, height: 100)
-                        .foregroundColor(.pink)
+                        .foregroundColor(.blue)
                     
-                    Text("Yum!")
+                    Text("Linken")
                         .font(.system(size: 48, weight: .bold))
-                        .foregroundColor(.pink)
+                        .foregroundColor(.blue)
                     
-                    Text("Find your match nearby")
+                    Text("Link with people nearby")
                         .font(.headline)
                         .foregroundColor(.secondary)
                 }

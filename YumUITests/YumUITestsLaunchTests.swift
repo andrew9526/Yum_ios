@@ -1,6 +1,6 @@
 //
-//  YumUITestsLaunchTests.swift
-//  YumUITests
+//  LinkenUITestsLaunchTests.swift
+//  LinkenUITests
 //
 //  Created by Ryan Andrew Biugos on 10/30/25.
 //

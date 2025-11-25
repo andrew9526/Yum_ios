@@ -1,6 +1,6 @@
 //
 //  ChatService.swift
-//  Yum
+//  Linken
 //
 //  Service for managing chat messages
 //

@@ -1,6 +1,6 @@
 //
 //  Like.swift
-//  Yum
+//  Linken
 //
 //  Model for user likes
 //

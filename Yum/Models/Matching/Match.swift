@@ -1,6 +1,6 @@
 //
 //  Match.swift
-//  Yum
+//  Linken
 //
 //  Model for matched users
 //

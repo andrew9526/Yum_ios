@@ -1,6 +1,6 @@
 //
 //  NearbyUser.swift
-//  Yum
+//  Linken
 //
 //  Model for nearby users discovered via BLE
 //

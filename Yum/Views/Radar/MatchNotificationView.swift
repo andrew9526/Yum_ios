@@ -1,6 +1,6 @@
 //
 //  MatchNotificationView.swift
-//  Yum
+//  Linken
 //
 //  Celebratory popup when users match
 //

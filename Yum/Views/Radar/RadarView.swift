@@ -1,6 +1,6 @@
 //
 //  RadarView.swift
-//  Yum
+//  Linken
 //
 //  Main radar screen showing nearby users with chat integration
 //
@@ -208,10 +208,10 @@ struct RadarView: View {
     
     private var headerView: some View {
         VStack(spacing: 4) {
-            Text("Yum!")
+            Text("Linken")
                 .font(.title)
                 .fontWeight(.bold)
-                .foregroundColor(.pink)
+                .foregroundColor(.blue)
             
             Text("\(viewModel.nearbyCount) nearby")
                 .font(.subheadline)

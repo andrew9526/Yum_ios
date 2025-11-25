@@ -31,9 +31,10 @@
 
 /* Begin PBXFileReference section */
 		3944416EDFBFA3A243D6C396 /* Pods_Yum.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Yum.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		5E060F662EB3491600240E04 /* Yum.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Yum.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		5E060F732EB3491700240E04 /* YumTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YumTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		5E060F7D2EB3491700240E04 /* YumUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = YumUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E060F662EB3491600240E04 /* Linken.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Linken.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E060F732EB3491700240E04 /* LinkenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LinkenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E060F7D2EB3491700240E04 /* LinkenUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LinkenUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		5E2D5E752ED6049F00978E92 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md; sourceTree = "<group>"; };
 		7FBDCBA521EB6112547D7F96 /* Pods_Yum_YumUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Yum_YumUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		979DE0914F7238D6784C63C9 /* Pods-Yum-YumUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum-YumUITests.release.xcconfig"; path = "Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests.release.xcconfig"; sourceTree = "<group>"; };
 		A45A9AC4A4B4B8D3542C3715 /* Pods-Yum-YumUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum-YumUITests.debug.xcconfig"; path = "Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests.debug.xcconfig"; sourceTree = "<group>"; };
@@ -45,12 +46,12 @@
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		5ED2209F2EBE4DF4002BD944 /* Exceptions for "Yum" folder in "Yum" target */ = {
+		5ED2209F2EBE4DF4002BD944 /* Exceptions for "Yum" folder in "Linken" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
 			);
-			target = 5E060F652EB3491600240E04 /* Yum */;
+			target = 5E060F652EB3491600240E04 /* Linken */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
@@ -58,7 +59,7 @@
 		5E060F682EB3491600240E04 /* Yum */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				5ED2209F2EBE4DF4002BD944 /* Exceptions for "Yum" folder in "Yum" target */,
+				5ED2209F2EBE4DF4002BD944 /* Exceptions for "Yum" folder in "Linken" target */,
 			);
 			path = Yum;
 			sourceTree = "<group>";
@@ -129,6 +130,7 @@
 		5E060F5D2EB3491600240E04 = {
 			isa = PBXGroup;
 			children = (
+				5E2D5E752ED6049F00978E92 /* README.md */,
 				5E060F682EB3491600240E04 /* Yum */,
 				5E060F762EB3491700240E04 /* YumTests */,
 				5E060F802EB3491700240E04 /* YumUITests */,
@@ -141,9 +143,9 @@
 		5E060F672EB3491600240E04 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				5E060F662EB3491600240E04 /* Yum.app */,
-				5E060F732EB3491700240E04 /* YumTests.xctest */,
-				5E060F7D2EB3491700240E04 /* YumUITests.xctest */,
+				5E060F662EB3491600240E04 /* Linken.app */,
+				5E060F732EB3491700240E04 /* LinkenTests.xctest */,
+				5E060F7D2EB3491700240E04 /* LinkenUITests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -151,9 +153,9 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		5E060F652EB3491600240E04 /* Yum */ = {
+		5E060F652EB3491600240E04 /* Linken */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5E060F872EB3491700240E04 /* Build configuration list for PBXNativeTarget "Yum" */;
+			buildConfigurationList = 5E060F872EB3491700240E04 /* Build configuration list for PBXNativeTarget "Linken" */;
 			buildPhases = (
 				F84BEC2AE95E07D1BD8A23BF /* [CP] Check Pods Manifest.lock */,
 				5E060F622EB3491600240E04 /* Sources */,
@@ -168,14 +170,14 @@
 			fileSystemSynchronizedGroups = (
 				5E060F682EB3491600240E04 /* Yum */,
 			);
-			name = Yum;
+			name = Linken;
 			productName = Yum;
-			productReference = 5E060F662EB3491600240E04 /* Yum.app */;
+			productReference = 5E060F662EB3491600240E04 /* Linken.app */;
 			productType = "com.apple.product-type.application";
 		};
-		5E060F722EB3491700240E04 /* YumTests */ = {
+		5E060F722EB3491700240E04 /* LinkenTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5E060F8A2EB3491700240E04 /* Build configuration list for PBXNativeTarget "YumTests" */;
+			buildConfigurationList = 5E060F8A2EB3491700240E04 /* Build configuration list for PBXNativeTarget "LinkenTests" */;
 			buildPhases = (
 				6C0F824C1AF1CADB704112AB /* [CP] Check Pods Manifest.lock */,
 				5E060F6F2EB3491700240E04 /* Sources */,
@@ -190,14 +192,14 @@
 			fileSystemSynchronizedGroups = (
 				5E060F762EB3491700240E04 /* YumTests */,
 			);
-			name = YumTests;
+			name = LinkenTests;
 			productName = YumTests;
-			productReference = 5E060F732EB3491700240E04 /* YumTests.xctest */;
+			productReference = 5E060F732EB3491700240E04 /* LinkenTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		5E060F7C2EB3491700240E04 /* YumUITests */ = {
+		5E060F7C2EB3491700240E04 /* LinkenUITests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 5E060F8D2EB3491700240E04 /* Build configuration list for PBXNativeTarget "YumUITests" */;
+			buildConfigurationList = 5E060F8D2EB3491700240E04 /* Build configuration list for PBXNativeTarget "LinkenUITests" */;
 			buildPhases = (
 				C3C9052A580972199B4CAEFA /* [CP] Check Pods Manifest.lock */,
 				5E060F792EB3491700240E04 /* Sources */,
@@ -213,9 +215,9 @@
 			fileSystemSynchronizedGroups = (
 				5E060F802EB3491700240E04 /* YumUITests */,
 			);
-			name = YumUITests;
+			name = LinkenUITests;
 			productName = YumUITests;
-			productReference = 5E060F7D2EB3491700240E04 /* YumUITests.xctest */;
+			productReference = 5E060F7D2EB3491700240E04 /* LinkenUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
 /* End PBXNativeTarget section */
@@ -241,7 +243,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 5E060F612EB3491600240E04 /* Build configuration list for PBXProject "Yum" */;
+			buildConfigurationList = 5E060F612EB3491600240E04 /* Build configuration list for PBXProject "Linken" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -255,9 +257,9 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				5E060F652EB3491600240E04 /* Yum */,
-				5E060F722EB3491700240E04 /* YumTests */,
-				5E060F7C2EB3491700240E04 /* YumUITests */,
+				5E060F652EB3491600240E04 /* Linken */,
+				5E060F722EB3491700240E04 /* LinkenTests */,
+				5E060F7C2EB3491700240E04 /* LinkenUITests */,
 			);
 		};
 /* End PBXProject section */
@@ -424,12 +426,12 @@
 /* Begin PBXTargetDependency section */
 		5E060F752EB3491700240E04 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 5E060F652EB3491600240E04 /* Yum */;
+			target = 5E060F652EB3491600240E04 /* Linken */;
 			targetProxy = 5E060F742EB3491700240E04 /* PBXContainerItemProxy */;
 		};
 		5E060F7F2EB3491700240E04 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 5E060F652EB3491600240E04 /* Yum */;
+			target = 5E060F652EB3491600240E04 /* Linken */;
 			targetProxy = 5E060F7E2EB3491700240E04 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -569,6 +571,12 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Yum/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Linken;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Linken! uses Bluetooth to discover nearby users for matching.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "Yum! needs Bluetooth to connect with nearby users.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Linken needs camera access to take your profile photo.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Linken! uses Face ID to keep your account secure.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Yum! needs photo library access to select your profile photo.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -579,7 +587,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.drbx.Yum;
+				PRODUCT_BUNDLE_IDENTIFIER = com.drbx.Linken;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -604,6 +612,12 @@
 				ENABLE_USER_SCRIPT_SANDBOXING = NO;
 				GENERATE_INFOPLIST_FILE = YES;
 				INFOPLIST_FILE = Yum/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = Linken;
+				INFOPLIST_KEY_NSBluetoothAlwaysUsageDescription = "Linken! uses Bluetooth to discover nearby users for matching.";
+				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "Yum! needs Bluetooth to connect with nearby users.";
+				INFOPLIST_KEY_NSCameraUsageDescription = "Linken needs camera access to take your profile photo.";
+				INFOPLIST_KEY_NSFaceIDUsageDescription = "Linken! uses Face ID to keep your account secure.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Yum! needs photo library access to select your profile photo.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -614,7 +628,7 @@
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.drbx.Yum;
+				PRODUCT_BUNDLE_IDENTIFIER = com.drbx.Linken;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_APPROACHABLE_CONCURRENCY = YES;
@@ -645,7 +659,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Yum.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Yum";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Linken.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Linken";
 			};
 			name = Debug;
 		};
@@ -668,7 +682,7 @@
 				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Yum.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Yum";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Linken.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/Linken";
 			};
 			name = Release;
 		};
@@ -717,7 +731,7 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		5E060F612EB3491600240E04 /* Build configuration list for PBXProject "Yum" */ = {
+		5E060F612EB3491600240E04 /* Build configuration list for PBXProject "Linken" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5E060F852EB3491700240E04 /* Debug */,
@@ -726,7 +740,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5E060F872EB3491700240E04 /* Build configuration list for PBXNativeTarget "Yum" */ = {
+		5E060F872EB3491700240E04 /* Build configuration list for PBXNativeTarget "Linken" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5E060F882EB3491700240E04 /* Debug */,
@@ -735,7 +749,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5E060F8A2EB3491700240E04 /* Build configuration list for PBXNativeTarget "YumTests" */ = {
+		5E060F8A2EB3491700240E04 /* Build configuration list for PBXNativeTarget "LinkenTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5E060F8B2EB3491700240E04 /* Debug */,
@@ -744,7 +758,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		5E060F8D2EB3491700240E04 /* Build configuration list for PBXNativeTarget "YumUITests" */ = {
+		5E060F8D2EB3491700240E04 /* Build configuration list for PBXNativeTarget "LinkenUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				5E060F8E2EB3491700240E04 /* Debug */,

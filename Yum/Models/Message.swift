@@ -1,6 +1,6 @@
 //
 //  Message.swift
-//  Yum
+//  Linken
 //
 //  Model for chat messages
 //

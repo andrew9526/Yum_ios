@@ -1,6 +1,6 @@
 //
 //  BLEManager.swift
-//  Yum
+//  Linken
 //
 //  Manages Bluetooth Low Energy device discovery and advertising
 //
@@ -75,7 +75,7 @@ class BLEManager: NSObject, ObservableObject {
         // Start advertising
         let advertisementData: [String: Any] = [
             CBAdvertisementDataServiceUUIDsKey: [serviceUUID],
-            CBAdvertisementDataLocalNameKey: "Yum-\(userId.prefix(8))"
+            CBAdvertisementDataLocalNameKey: "Linken-\(userId.prefix(8))"
         ]
         peripheralManager.startAdvertising(advertisementData)
         

@@ -1,6 +1,6 @@
 //
 //  MatchService.swift
-//  Yum
+//  Linken
 //
 //  Service for handling likes, matches, and chat creation
 //

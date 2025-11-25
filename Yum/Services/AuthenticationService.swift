@@ -1,6 +1,6 @@
 //
 //  AuthenticationService.swift
-//  Yum
+//  Linken
 //
 //  Handles all Firebase Authentication operations
 //

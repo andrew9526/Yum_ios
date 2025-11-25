@@ -1,6 +1,6 @@
 //
-//  YumApp.swift
-//  Yum
+//  LinkenApp.swift
+//  Linken
 //
 //  Created by Ryan Andrew Biugos on 10/30/25.
 //
@@ -9,7 +9,7 @@ import SwiftUI
 import FirebaseCore
 
 @main
-struct YumApp: App {
+struct LinkenApp: App {
     
     // Initialize Firebase when app launches
     init() {

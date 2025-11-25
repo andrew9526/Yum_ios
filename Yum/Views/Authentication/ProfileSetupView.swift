@@ -1,6 +1,6 @@
 //
 //  ProfileSetupView.swift
-//  Yum
+//  Linken
 //
 //  Profile setup screen for new users
 //

@@ -1,6 +1,6 @@
 //
 //  ChatView.swift
-//  Yum
+//  Linken
 //
 //  Chat interface for messaging matched users
 //

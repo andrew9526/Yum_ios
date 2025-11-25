@@ -3,9 +3,9 @@
 <plist version="1.0">
 <dict>
 	<key>CLIENT_ID</key>
-	<string>686287755631-4i3nba5huaoo2vtetmpvb8jlq8gknm48.apps.googleusercontent.com</string>
+	<string>686287755631-l9922k5nrrqo33tgs93tp5opu4feklgh.apps.googleusercontent.com</string>
 	<key>REVERSED_CLIENT_ID</key>
-	<string>com.googleusercontent.apps.686287755631-4i3nba5huaoo2vtetmpvb8jlq8gknm48</string>
+	<string>com.googleusercontent.apps.686287755631-l9922k5nrrqo33tgs93tp5opu4feklgh</string>
 	<key>API_KEY</key>
 	<string>AIzaSyCVHh3CjAW8LsSiUkVEaCN-zFMtvcPhNuA</string>
 	<key>GCM_SENDER_ID</key>
@@ -13,7 +13,7 @@
 	<key>PLIST_VERSION</key>
 	<string>1</string>
 	<key>BUNDLE_ID</key>
-	<string>com.drbx.Yum</string>
+	<string>com.drbx.Linken</string>
 	<key>PROJECT_ID</key>
 	<string>yumapp-444a8</string>
 	<key>STORAGE_BUCKET</key>
@@ -29,6 +29,8 @@
 	<key>IS_SIGNIN_ENABLED</key>
 	<true></true>
 	<key>GOOGLE_APP_ID</key>
-	<string>1:686287755631:ios:1b9ae88fa91f2c44f1709a</string>
+	<string>1:686287755631:ios:abb9e9bbc38b738ff1709a</string>
+	<key>DATABASE_URL</key>
+	<string>https://yumapp-444a8-default-rtdb.asia-southeast1.firebasedatabase.app</string>
 </dict>
 </plist>
