@@ -7,9 +7,14 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		01B6BF35B0A0DF14C55FE857 /* Pods_YumTests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = ED55AFD6CB6ACE68EDA2F132 /* Pods_YumTests.framework */; };
-		4442DC7850A8008CEBB3F96E /* Pods_Yum.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3944416EDFBFA3A243D6C396 /* Pods_Yum.framework */; };
-		E30C0AEF5E2B65AA0171D5B9 /* Pods_Yum_YumUITests.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 7FBDCBA521EB6112547D7F96 /* Pods_Yum_YumUITests.framework */; };
+		5E5B3FF62EEEACB200200F93 /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 5E5B3FF52EEEACB200200F93 /* GoogleSignIn */; };
+		5E5B3FF82EEEACB200200F93 /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 5E5B3FF72EEEACB200200F93 /* GoogleSignInSwift */; };
+		5E95408B2EEEBB4900D7440A /* GoogleSignIn in Frameworks */ = {isa = PBXBuildFile; productRef = 5E95408A2EEEBB4900D7440A /* GoogleSignIn */; };
+		5E95408D2EEEBB4900D7440A /* GoogleSignInSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 5E95408C2EEEBB4900D7440A /* GoogleSignInSwift */; };
+		5E9540902EEEBC1300D7440A /* FirebaseAuth in Frameworks */ = {isa = PBXBuildFile; productRef = 5E95408F2EEEBC1300D7440A /* FirebaseAuth */; };
+		5E9540922EEEBC1300D7440A /* FirebaseCore in Frameworks */ = {isa = PBXBuildFile; productRef = 5E9540912EEEBC1300D7440A /* FirebaseCore */; };
+		5E9540942EEEBC1300D7440A /* FirebaseFirestore in Frameworks */ = {isa = PBXBuildFile; productRef = 5E9540932EEEBC1300D7440A /* FirebaseFirestore */; };
+		5E9540962EEEBC1300D7440A /* FirebaseStorage in Frameworks */ = {isa = PBXBuildFile; productRef = 5E9540952EEEBC1300D7440A /* FirebaseStorage */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
@@ -30,19 +35,10 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		3944416EDFBFA3A243D6C396 /* Pods_Yum.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Yum.framework; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E060F662EB3491600240E04 /* Linken.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Linken.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E060F732EB3491700240E04 /* LinkenTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LinkenTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E060F7D2EB3491700240E04 /* LinkenUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = LinkenUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		5E2D5E752ED6049F00978E92 /* README.md */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = README.md; sourceTree = "<group>"; };
-		7FBDCBA521EB6112547D7F96 /* Pods_Yum_YumUITests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_Yum_YumUITests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		979DE0914F7238D6784C63C9 /* Pods-Yum-YumUITests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum-YumUITests.release.xcconfig"; path = "Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests.release.xcconfig"; sourceTree = "<group>"; };
-		A45A9AC4A4B4B8D3542C3715 /* Pods-Yum-YumUITests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum-YumUITests.debug.xcconfig"; path = "Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests.debug.xcconfig"; sourceTree = "<group>"; };
-		C060A48CA93B0ABEFAB74E67 /* Pods-YumTests.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-YumTests.release.xcconfig"; path = "Target Support Files/Pods-YumTests/Pods-YumTests.release.xcconfig"; sourceTree = "<group>"; };
-		C660877AC6C17948CF43AA40 /* Pods-Yum.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum.release.xcconfig"; path = "Target Support Files/Pods-Yum/Pods-Yum.release.xcconfig"; sourceTree = "<group>"; };
-		DD24EE20B440A128E81A7225 /* Pods-YumTests.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-YumTests.debug.xcconfig"; path = "Target Support Files/Pods-YumTests/Pods-YumTests.debug.xcconfig"; sourceTree = "<group>"; };
-		ED55AFD6CB6ACE68EDA2F132 /* Pods_YumTests.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_YumTests.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		EF0B855D77818D30E4C3BDAF /* Pods-Yum.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Yum.debug.xcconfig"; path = "Target Support Files/Pods-Yum/Pods-Yum.debug.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
@@ -64,16 +60,6 @@
 			path = Yum;
 			sourceTree = "<group>";
 		};
-		5E060F762EB3491700240E04 /* YumTests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = YumTests;
-			sourceTree = "<group>";
-		};
-		5E060F802EB3491700240E04 /* YumUITests */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = YumUITests;
-			sourceTree = "<group>";
-		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -81,7 +67,14 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				4442DC7850A8008CEBB3F96E /* Pods_Yum.framework in Frameworks */,
+				5E5B3FF82EEEACB200200F93 /* GoogleSignInSwift in Frameworks */,
+				5E9540902EEEBC1300D7440A /* FirebaseAuth in Frameworks */,
+				5E95408D2EEEBB4900D7440A /* GoogleSignInSwift in Frameworks */,
+				5E5B3FF62EEEACB200200F93 /* GoogleSignIn in Frameworks */,
+				5E9540922EEEBC1300D7440A /* FirebaseCore in Frameworks */,
+				5E9540962EEEBC1300D7440A /* FirebaseStorage in Frameworks */,
+				5E95408B2EEEBB4900D7440A /* GoogleSignIn in Frameworks */,
+				5E9540942EEEBC1300D7440A /* FirebaseFirestore in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -89,7 +82,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				01B6BF35B0A0DF14C55FE857 /* Pods_YumTests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -97,46 +89,18 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				E30C0AEF5E2B65AA0171D5B9 /* Pods_Yum_YumUITests.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		1B2C3E6E278DA05B70683260 /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				3944416EDFBFA3A243D6C396 /* Pods_Yum.framework */,
-				7FBDCBA521EB6112547D7F96 /* Pods_Yum_YumUITests.framework */,
-				ED55AFD6CB6ACE68EDA2F132 /* Pods_YumTests.framework */,
-			);
-			name = Frameworks;
-			sourceTree = "<group>";
-		};
-		2D600ED1B31FB017FBFB9ED3 /* Pods */ = {
-			isa = PBXGroup;
-			children = (
-				EF0B855D77818D30E4C3BDAF /* Pods-Yum.debug.xcconfig */,
-				C660877AC6C17948CF43AA40 /* Pods-Yum.release.xcconfig */,
-				A45A9AC4A4B4B8D3542C3715 /* Pods-Yum-YumUITests.debug.xcconfig */,
-				979DE0914F7238D6784C63C9 /* Pods-Yum-YumUITests.release.xcconfig */,
-				DD24EE20B440A128E81A7225 /* Pods-YumTests.debug.xcconfig */,
-				C060A48CA93B0ABEFAB74E67 /* Pods-YumTests.release.xcconfig */,
-			);
-			path = Pods;
-			sourceTree = "<group>";
-		};
 		5E060F5D2EB3491600240E04 = {
 			isa = PBXGroup;
 			children = (
 				5E2D5E752ED6049F00978E92 /* README.md */,
 				5E060F682EB3491600240E04 /* Yum */,
-				5E060F762EB3491700240E04 /* YumTests */,
-				5E060F802EB3491700240E04 /* YumUITests */,
 				5E060F672EB3491600240E04 /* Products */,
-				2D600ED1B31FB017FBFB9ED3 /* Pods */,
-				1B2C3E6E278DA05B70683260 /* Frameworks */,
 			);
 			sourceTree = "<group>";
 		};
@@ -157,11 +121,9 @@
 			isa = PBXNativeTarget;
 			buildConfigurationList = 5E060F872EB3491700240E04 /* Build configuration list for PBXNativeTarget "Linken" */;
 			buildPhases = (
-				F84BEC2AE95E07D1BD8A23BF /* [CP] Check Pods Manifest.lock */,
 				5E060F622EB3491600240E04 /* Sources */,
 				5E060F632EB3491600240E04 /* Frameworks */,
 				5E060F642EB3491600240E04 /* Resources */,
-				4E7BF5F0AF0C9568C649494C /* [CP] Embed Pods Frameworks */,
 			);
 			buildRules = (
 			);
@@ -189,9 +151,6 @@
 			dependencies = (
 				5E060F752EB3491700240E04 /* PBXTargetDependency */,
 			);
-			fileSystemSynchronizedGroups = (
-				5E060F762EB3491700240E04 /* YumTests */,
-			);
 			name = LinkenTests;
 			productName = YumTests;
 			productReference = 5E060F732EB3491700240E04 /* LinkenTests.xctest */;
@@ -211,9 +170,6 @@
 			);
 			dependencies = (
 				5E060F7F2EB3491700240E04 /* PBXTargetDependency */,
-			);
-			fileSystemSynchronizedGroups = (
-				5E060F802EB3491700240E04 /* YumUITests */,
 			);
 			name = LinkenUITests;
 			productName = YumUITests;
@@ -252,6 +208,10 @@
 			);
 			mainGroup = 5E060F5D2EB3491600240E04;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				5E9540892EEEBB4900D7440A /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */,
+				5E95408E2EEEBC1300D7440A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 5E060F672EB3491600240E04 /* Products */;
 			projectDirPath = "";
@@ -289,27 +249,6 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXShellScriptBuildPhase section */
-		4E7BF5F0AF0C9568C649494C /* [CP] Embed Pods Frameworks */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Yum/Pods-Yum-frameworks-${CONFIGURATION}-input-files.xcfilelist",
-			);
-			inputPaths = (
-			);
-			name = "[CP] Embed Pods Frameworks";
-			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Yum/Pods-Yum-frameworks-${CONFIGURATION}-output-files.xcfilelist",
-			);
-			outputPaths = (
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Yum/Pods-Yum-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
 		6C0F824C1AF1CADB704112AB /* [CP] Check Pods Manifest.lock */ = {
 			isa = PBXShellScriptBuildPhase;
 			buildActionMask = 2147483647;
@@ -325,7 +264,6 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-YumTests-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -347,7 +285,6 @@
 			outputFileListPaths = (
 			);
 			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Yum-YumUITests-checkManifestLockResult.txt",
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
@@ -360,41 +297,17 @@
 			files = (
 			);
 			inputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests-frameworks-${CONFIGURATION}-input-files.xcfilelist",
 			);
 			inputPaths = (
 			);
 			name = "[CP] Embed Pods Frameworks";
 			outputFileListPaths = (
-				"${PODS_ROOT}/Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests-frameworks-${CONFIGURATION}-output-files.xcfilelist",
 			);
 			outputPaths = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 			shellPath = /bin/sh;
-			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-Yum-YumUITests/Pods-Yum-YumUITests-frameworks.sh\"\n";
-			showEnvVarsInLog = 0;
-		};
-		F84BEC2AE95E07D1BD8A23BF /* [CP] Check Pods Manifest.lock */ = {
-			isa = PBXShellScriptBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-			);
-			inputFileListPaths = (
-			);
-			inputPaths = (
-				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
-				"${PODS_ROOT}/Manifest.lock",
-			);
-			name = "[CP] Check Pods Manifest.lock";
-			outputFileListPaths = (
-			);
-			outputPaths = (
-				"$(DERIVED_FILE_DIR)/Pods-Yum-checkManifestLockResult.txt",
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-			shellPath = /bin/sh;
-			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			shellScript = "";
 			showEnvVarsInLog = 0;
 		};
 /* End PBXShellScriptBuildPhase section */
@@ -560,7 +473,6 @@
 		};
 		5E060F882EB3491700240E04 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = EF0B855D77818D30E4C3BDAF /* Pods-Yum.debug.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -576,7 +488,7 @@
 				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "Yum! needs Bluetooth to connect with nearby users.";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Linken needs camera access to take your profile photo.";
 				INFOPLIST_KEY_NSFaceIDUsageDescription = "Linken! uses Face ID to keep your account secure.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Yum! needs photo library access to select your profile photo.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Linken! needs photo library access to select your profile photo.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -601,7 +513,6 @@
 		};
 		5E060F892EB3491700240E04 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C660877AC6C17948CF43AA40 /* Pods-Yum.release.xcconfig */;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
@@ -617,7 +528,7 @@
 				INFOPLIST_KEY_NSBluetoothPeripheralUsageDescription = "Yum! needs Bluetooth to connect with nearby users.";
 				INFOPLIST_KEY_NSCameraUsageDescription = "Linken needs camera access to take your profile photo.";
 				INFOPLIST_KEY_NSFaceIDUsageDescription = "Linken! uses Face ID to keep your account secure.";
-				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Yum! needs photo library access to select your profile photo.";
+				INFOPLIST_KEY_NSPhotoLibraryUsageDescription = "Linken! needs photo library access to select your profile photo.";
 				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
 				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
 				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
@@ -642,7 +553,6 @@
 		};
 		5E060F8B2EB3491700240E04 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = DD24EE20B440A128E81A7225 /* Pods-YumTests.debug.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -665,7 +575,6 @@
 		};
 		5E060F8C2EB3491700240E04 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = C060A48CA93B0ABEFAB74E67 /* Pods-YumTests.release.xcconfig */;
 			buildSettings = {
 				BUNDLE_LOADER = "$(TEST_HOST)";
 				CODE_SIGN_STYLE = Automatic;
@@ -688,7 +597,6 @@
 		};
 		5E060F8E2EB3491700240E04 /* Debug */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = A45A9AC4A4B4B8D3542C3715 /* Pods-Yum-YumUITests.debug.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -709,7 +617,6 @@
 		};
 		5E060F8F2EB3491700240E04 /* Release */ = {
 			isa = XCBuildConfiguration;
-			baseConfigurationReference = 979DE0914F7238D6784C63C9 /* Pods-Yum-YumUITests.release.xcconfig */;
 			buildSettings = {
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 1;
@@ -768,6 +675,76 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		5E5B3FF42EEEACB200200F93 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 9.0.0;
+			};
+		};
+		5E9540892EEEBB4900D7440A /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/google/GoogleSignIn-iOS";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 8.0.0;
+			};
+		};
+		5E95408E2EEEBC1300D7440A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/firebase/firebase-ios-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 11.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		5E5B3FF52EEEACB200200F93 /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E5B3FF42EEEACB200200F93 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		5E5B3FF72EEEACB200200F93 /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E5B3FF42EEEACB200200F93 /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		5E95408A2EEEBB4900D7440A /* GoogleSignIn */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E9540892EEEBB4900D7440A /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignIn;
+		};
+		5E95408C2EEEBB4900D7440A /* GoogleSignInSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E9540892EEEBB4900D7440A /* XCRemoteSwiftPackageReference "GoogleSignIn-iOS" */;
+			productName = GoogleSignInSwift;
+		};
+		5E95408F2EEEBC1300D7440A /* FirebaseAuth */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E95408E2EEEBC1300D7440A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseAuth;
+		};
+		5E9540912EEEBC1300D7440A /* FirebaseCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E95408E2EEEBC1300D7440A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseCore;
+		};
+		5E9540932EEEBC1300D7440A /* FirebaseFirestore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E95408E2EEEBC1300D7440A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseFirestore;
+		};
+		5E9540952EEEBC1300D7440A /* FirebaseStorage */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 5E95408E2EEEBC1300D7440A /* XCRemoteSwiftPackageReference "firebase-ios-sdk" */;
+			productName = FirebaseStorage;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 5E060F5E2EB3491600240E04 /* Project object */;
 }

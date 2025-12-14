@@ -7,7 +7,7 @@
 
 import Foundation
 
-struct NearbyUser: Identifiable {
+struct NearbyUser: Identifiable, Equatable {
     let id: String // User's UID from Firestore
     var user: User
     var distance: Double // Approximate distance in meters
@@ -34,6 +34,15 @@ struct NearbyUser: Identifiable {
     // Check if user is still nearby (seen in last 10 seconds)
     var isActive: Bool {
         Date().timeIntervalSince(lastSeen) < 10
+    }
+    
+    // MARK: - Equatable Conformance
+    
+    static func == (lhs: NearbyUser, rhs: NearbyUser) -> Bool {
+        // Compare by id, distance, and angle for positioning purposes
+        lhs.id == rhs.id &&
+        lhs.distance == rhs.distance &&
+        lhs.angle == rhs.angle
     }
 }
 

@@ -17,6 +17,7 @@ struct RadarView: View {
     @State private var matchedUser: User?
     @State private var showingMatches = false
     @State private var selectedMatchForChat: Match?
+    @State private var userPositions: [String: CGPoint] = [:]
     
     init(authService: AuthenticationService) {
         self.authService = authService
@@ -66,6 +67,9 @@ struct RadarView: View {
                         }
                     }
                     .frame(width: 300, height: 300)
+                    .onChange(of: viewModel.displayUsers) { _ in
+                        updateUserPositions()
+                    }
                     
                     // Stats
                     statsView
@@ -108,6 +112,7 @@ struct RadarView: View {
                 if let userId = authService.currentUser?.id {
                     matchService.listenToMatches(userId: userId)
                 }
+                updateUserPositions()
             }
             .onDisappear {
                 viewModel.stopRadar()
@@ -274,12 +279,18 @@ struct RadarView: View {
         .opacity(0.3)
     }
     
+    private func updateUserPositions() {
+        userPositions = RadarPositioning.calculatePositions(
+            for: viewModel.displayUsers,
+            maxDisplayCount: 8
+        )
+    }
+    
     private func userDotView(for nearbyUser: NearbyUser) -> some View {
-        let radius: CGFloat = min(CGFloat(nearbyUser.distance) * 1.5, 140) // Scale distance to radar
-        let angle = nearbyUser.angle
+        let position = userPositions[nearbyUser.id] ?? CGPoint(x: 150, y: 150)
         
-        let x = 150 + radius * cos(angle * .pi / 180)
-        let y = 150 + radius * sin(angle * .pi / 180)
+        let x = position.x
+        let y = position.y
         
         return Button(action: {
             selectedUser = nearbyUser
