@@ -2,8 +2,8 @@
 //  ChatListView.swift
 //  Linken
 //
-//  Chat tab - "New Matches" row + "Recent Chats" list with last-message
-//  previews, unread badges, and read receipts.
+//  Chat tab - "Recent Chats" list with last-message previews, unread
+//  badges, and read receipts.
 //
 
 import SwiftUI
@@ -18,10 +18,6 @@ struct ChatListView: View {
     @State private var searchText = ""
 
     private var matches: [Match] { matchService.matches }
-
-    private var recentMatches: [Match] {
-        Array(matches.sorted { $0.matchedAt > $1.matchedAt }.prefix(5))
-    }
 
     private var recentChats: [Match] {
         let sorted = matches.sorted {
@@ -49,9 +45,6 @@ struct ChatListView: View {
                 } else {
                     ScrollView {
                         VStack(alignment: .leading, spacing: Theme.Spacing.lg) {
-                            if !recentMatches.isEmpty {
-                                newMatchesSection
-                            }
                             recentChatsSection
                         }
                         .padding(.top, Theme.Spacing.marginMobile)
@@ -75,33 +68,6 @@ struct ChatListView: View {
                     try? authService.signOut()
                 }
                 Button("Cancel", role: .cancel) {}
-            }
-        }
-    }
-
-    private var newMatchesSection: some View {
-        VStack(alignment: .leading, spacing: Theme.Spacing.md) {
-            HStack {
-                Text("New Matches")
-                    .font(Theme.Fonts.headlineSm())
-                    .foregroundColor(Theme.Colors.primary)
-                Spacer()
-                Text("\(recentMatches.count) New")
-                    .font(Theme.Fonts.labelLg())
-                    .foregroundColor(Theme.Colors.secondary)
-                    .padding(.horizontal, Theme.Spacing.sm)
-                    .padding(.vertical, 4)
-                    .background(Capsule().fill(Theme.Colors.secondary.opacity(0.1)))
-            }
-
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: Theme.Spacing.md) {
-                    ForEach(Array(recentMatches.enumerated()), id: \.element.id) { index, match in
-                        if let otherUser = match.getOtherUser(currentUserId: currentUserId) {
-                            NewMatchAvatarView(user: otherUser, index: index)
-                        }
-                    }
-                }
             }
         }
     }

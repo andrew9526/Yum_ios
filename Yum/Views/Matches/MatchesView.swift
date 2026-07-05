@@ -93,7 +93,7 @@ struct MatchesView: View {
                 .font(Theme.Fonts.headlineSm())
                 .foregroundColor(Theme.Colors.primary)
 
-            LazyVGrid(columns: [GridItem(.flexible()), GridItem(.flexible())], spacing: Theme.Spacing.md) {
+            LazyVStack(spacing: Theme.Spacing.md) {
                 ForEach(matches) { match in
                     if let otherUser = match.getOtherUser(currentUserId: currentUserId) {
                         matchCardView(match: match, user: otherUser)
@@ -132,7 +132,7 @@ struct MatchesView: View {
                 HStack {
                     VStack(alignment: .leading, spacing: 2) {
                         Text("\(user.nickname), \(user.age)")
-                            .font(Theme.Fonts.headlineSm())
+                            .font(Theme.Fonts.headlineMd())
                             .foregroundColor(.white)
                         Text("Matched \(match.matchedAt.formatted(date: .abbreviated, time: .omitted))")
                             .font(Theme.Fonts.labelSm())
@@ -141,12 +141,12 @@ struct MatchesView: View {
                     Spacer()
                     Image(systemName: "message.fill")
                         .foregroundColor(.white)
-                        .padding(10)
+                        .padding(12)
                         .background(Circle().fill(Theme.Colors.primary))
                 }
-                .padding(Theme.Spacing.md)
+                .padding(Theme.Spacing.lg)
             }
-            .frame(height: 320)
+            .frame(height: 380)
             .clipShape(RoundedRectangle(cornerRadius: Theme.Radius.default, style: .continuous))
         }
         .buttonStyle(PlainButtonStyle())
