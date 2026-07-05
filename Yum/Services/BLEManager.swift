@@ -216,7 +216,7 @@ extension BLEManager: CBCentralManagerDelegate {
     func centralManager(_ central: CBCentralManager, didDiscover peripheral: CBPeripheral, advertisementData: [String: Any], rssi RSSI: NSNumber) {
         // Extract user ID hint from advertisement
         guard let localName = advertisementData[CBAdvertisementDataLocalNameKey] as? String,
-              localName.hasPrefix("Yum-") else {
+              localName.hasPrefix("Linken-") else {
             return
         }
         

@@ -20,8 +20,8 @@ struct MatchNotificationView: View {
             // Background
             LinearGradient(
                 gradient: Gradient(colors: [
-                    Color.pink.opacity(0.8),
-                    Color.purple.opacity(0.8)
+                    Theme.Colors.secondary.opacity(0.9),
+                    Theme.Colors.tertiary.opacity(0.9)
                 ]),
                 startPoint: .topLeading,
                 endPoint: .bottomTrailing
@@ -79,24 +79,24 @@ struct MatchNotificationView: View {
                                     Text(String(matchedUser.nickname.prefix(1)))
                                         .font(.system(size: 60))
                                         .fontWeight(.bold)
-                                        .foregroundColor(.pink)
+                                        .foregroundColor(Theme.Colors.secondary)
                                 case .failure:
                                     Text(String(matchedUser.nickname.prefix(1)))
                                         .font(.system(size: 60))
                                         .fontWeight(.bold)
-                                        .foregroundColor(.pink)
+                                        .foregroundColor(Theme.Colors.secondary)
                                 @unknown default:
                                     Text(String(matchedUser.nickname.prefix(1)))
                                         .font(.system(size: 60))
                                         .fontWeight(.bold)
-                                        .foregroundColor(.pink)
+                                        .foregroundColor(Theme.Colors.secondary)
                                 }
                             }
                         } else {
                             Text(String(matchedUser.nickname.prefix(1)))
                                 .font(.system(size: 60))
                                 .fontWeight(.bold)
-                                .foregroundColor(.pink)
+                                .foregroundColor(Theme.Colors.secondary)
                         }
                     }
                     .scaleEffect(scale)
@@ -123,7 +123,7 @@ struct MatchNotificationView: View {
                 Button(action: onChatNow) {
                     Text("Chat Now")
                         .font(.headline)
-                        .foregroundColor(.pink)
+                        .foregroundColor(Theme.Colors.secondary)
                         .frame(maxWidth: .infinity)
                         .frame(height: 55)
                         .background(Color.white)

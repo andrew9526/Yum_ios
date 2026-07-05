@@ -192,6 +192,25 @@ class ChatService: ObservableObject {
         }
     }
     
+    // MARK: - Fetch Unread Count (per chat room)
+
+    /// Get count of unread messages for current user in a specific chat room
+    func fetchUnreadCount(chatRoomId: String, userId: String) async -> Int {
+        do {
+            let snapshot = try await db.collection("chats")
+                .document(chatRoomId)
+                .collection("messages")
+                .whereField("receiverId", isEqualTo: userId)
+                .whereField("isRead", isEqualTo: false)
+                .getDocuments()
+
+            return snapshot.documents.count
+        } catch {
+            print("❌ Error fetching unread count for chat: \(error.localizedDescription)")
+            return 0
+        }
+    }
+
     // MARK: - Fetch Last Message
     
     /// Get last message in a chat room

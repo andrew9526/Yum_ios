@@ -130,16 +130,16 @@ struct ChatView: View {
             
             Image(systemName: "message.fill")
                 .font(.system(size: 60))
-                .foregroundColor(.gray.opacity(0.5))
-            
+                .foregroundColor(Theme.Colors.outline.opacity(0.5))
+
             Text("No messages yet")
                 .font(.title3)
                 .fontWeight(.semibold)
-                .foregroundColor(.secondary)
-            
+                .foregroundColor(Theme.Colors.onSurfaceVariant)
+
             Text("Say hi to \(otherUser?.nickname ?? "your match")!")
                 .font(.subheadline)
-                .foregroundColor(.secondary)
+                .foregroundColor(Theme.Colors.onSurfaceVariant)
             
             Spacer()
         }
@@ -156,16 +156,16 @@ struct ChatView: View {
                 .textFieldStyle(PlainTextFieldStyle())
                 .padding(.horizontal, 12)
                 .padding(.vertical, 8)
-                .background(Color.gray.opacity(0.1))
+                .background(Theme.Colors.surfaceContainer)
                 .cornerRadius(20)
                 .lineLimit(1...5)
                 .focused($isTextFieldFocused)
-            
+
             // Send Button
             Button(action: sendMessage) {
                 Image(systemName: "arrow.up.circle.fill")
                     .font(.system(size: 32))
-                    .foregroundColor(messageText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? .gray : .pink)
+                    .foregroundColor(messageText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? Theme.Colors.outline : Theme.Colors.secondary)
             }
             .disabled(messageText.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty || isLoading)
         }
@@ -230,7 +230,7 @@ struct MessageBubbleView: View {
                 Text(message.text)
                     .padding(.horizontal, 16)
                     .padding(.vertical, 10)
-                    .background(isCurrentUser ? Color.pink : Color.gray.opacity(0.2))
+                    .background(isCurrentUser ? Theme.Colors.secondary : Theme.Colors.surfaceContainer)
                     .foregroundColor(isCurrentUser ? .white : .primary)
                     .cornerRadius(20)
                 
