@@ -19,6 +19,7 @@ struct LinkenApp: App {
     var body: some Scene {
         WindowGroup {
             LoginView()  // Changed from ContentView() to LoginView()
+                .preferredColorScheme(.light)
         }
     }
 }
